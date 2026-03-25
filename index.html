@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bored? Try This</title>
+
+<style>
+body {
+    background: #111;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 100px;
+}
+
+button {
+    background: lime;
+    color: black;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 30px;
+    font-size: 24px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Are You Bored? 🎲</h1>
+<p>Click and discover your fate 😏</p>
+
+<button onclick="generate()">Try Now</button>
+
+<div id="result"></div>
+
+<button onclick="share()" style="margin-top:20px;">
+Share with Friends 🚀
+</button>
+
+<script>
+function generate() {
+    var messages = [
+        "You are 93% lucky today 🍀",
+        "You're secretly rich 💸",
+        "Something unexpected will happen tomorrow 😳",
+        "You're a true gaming beast 🎮",
+        "Someone might fall in love with you today 😏",
+        "Your luck is about to explode 💥"
+    ];
+
+    var r = Math.floor(Math.random() * messages.length);
+    document.getElementById("result").innerText = messages[r];
+}
+
+function share() {
+    navigator.clipboard.writeText(window.location.href);
+    alert("Link copied! Send it to your friends 🔥");
+}
+</script>
+
+</body>
+</html>
